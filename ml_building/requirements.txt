@@ -1,0 +1,10 @@
+flask
+pandas
+numpy
+jupyterlab
+matplotlib
+seaborn
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn

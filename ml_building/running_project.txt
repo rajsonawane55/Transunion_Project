@@ -1,0 +1,9 @@
+⚡ Quick Recap
+Step	Command	Purpose
+1	cd <your_project_path>	Move to your project folder
+2	.\.venv\Scripts\activate	Activate virtual environment
+3	pip install -r requirements.txt	Install dependencies
+4	python predict.py	Run your model prediction script
+ uvicorn app:app --reload
+
+ streamlit run predict.py
